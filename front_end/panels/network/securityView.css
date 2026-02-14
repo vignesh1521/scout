@@ -1,0 +1,98 @@
+/*
+ * Copyright 2024 The Chromium Authors
+ * Use of this source code is governed by a BSD-style license that can be
+ * found in the LICENSE file.
+ */
+
+.security-view {
+  overflow: auto;
+}
+
+.security-container {
+  padding: 12px;
+}
+
+.security-title {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: var(--sys-color-on-surface);
+}
+
+.security-checks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.security-check-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px;
+  background-color: var(--sys-color-surface-variant);
+  border-radius: 4px;
+}
+
+.security-check-label {
+  color: var(--sys-color-on-surface);
+  font-weight: 400;
+}
+
+.security-check-status {
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+.status-pass {
+  color: var(--sys-color-green);
+  background-color: var(--sys-color-green-container);
+}
+
+.status-fail {
+  color: var(--sys-color-error);
+  background-color: var(--sys-color-error-container);
+}
+
+.status-warning {
+  color: var(--sys-color-orange);
+  background-color: var(--sys-color-orange-container);
+}
+
+.security-score {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  background-color: var(--sys-color-surface2);
+  border-radius: 6px;
+  margin-top: 8px;
+}
+
+.security-score-label {
+  font-weight: 500;
+  color: var(--sys-color-on-surface);
+}
+
+.security-score-value {
+  font-weight: 700;
+  font-size: 16px;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.score-good {
+  color: var(--sys-color-green);
+  background-color: var(--sys-color-green-container);
+}
+
+.score-medium {
+  color: var(--sys-color-orange);
+  background-color: var(--sys-color-orange-container);
+}
+
+.score-poor {
+  color: var(--sys-color-error);
+  background-color: var(--sys-color-error-container);
+}
